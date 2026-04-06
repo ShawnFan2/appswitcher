@@ -1,0 +1,29 @@
+# Xcode build artifacts
+build/
+*.xcarchive
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode user settings
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/contents.xcworkspacedata
+xcuserdata/
+
+# Generated files
+AppSwitcher/Info.plist
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# DMG output
+*.dmg
+
+# Swift Package Manager
+.build/
+.swiftpm/

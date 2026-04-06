@@ -1,0 +1,39 @@
+name: AppSwitcher
+options:
+  bundleIdPrefix: com.appswitcher
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+
+settings:
+  SWIFT_VERSION: "5.9"
+  MACOSX_DEPLOYMENT_TARGET: "13.0"
+
+targets:
+  AppSwitcher:
+    type: application
+    platform: macOS
+    sources:
+      - path: AppSwitcher
+    info:
+      path: AppSwitcher/Info.plist
+      properties:
+        CFBundleName: AppSwitcher
+        CFBundleDisplayName: AppSwitcher
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "$(MACOSX_DEPLOYMENT_TARGET)"
+        NSPrincipalClass: NSApplication
+        NSHumanReadableCopyright: "Copyright © 2026. All rights reserved."
+        NSSupportsAutomaticTermination: false
+        NSSupportsSuddenTermination: false
+    settings:
+      PRODUCT_NAME: AppSwitcher
+      PRODUCT_BUNDLE_IDENTIFIER: com.appswitcher.AppSwitcher
+      CODE_SIGN_STYLE: Automatic
+      ENABLE_HARDENED_RUNTIME: YES
+      CODE_SIGN_ENTITLEMENTS: AppSwitcher/AppSwitcher.entitlements
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - sdk: Carbon.framework
+      - sdk: ServiceManagement.framework
